@@ -18,18 +18,25 @@ public class StackEjemplos {
         
         String c = "(()[])";
         Stack<Character> s = new Stack<>();
-        for (int i = 0; i < c.length(); i++){
-            char ch = c.charAt(i);
-
-            if ( c == "(" || c == "[" || c == "{" )
+        for (char ch : c.toCharArray()) {
+            
+            if (ch == '(' || ch == '['){
                 s.push(ch);
-            if(c ==")" || c == "]" || C == "}")
+            }
+            if (ch == ')' || ch == ']'){
                 if (s.isEmpty()){
                     return false;
                 }
-                u = s.pop();
-            if (u == c)
+                char u = s.pop();
+                if (ch == ')' && u != '('){
+                    return false;
+                }
+                if (ch == ']' && u != '['){
+                    return false;
+                }
+            }
         }
+            return s.isEmpty();
     }
 
     private void runEjemplo3() {
