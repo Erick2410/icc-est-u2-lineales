@@ -13,7 +13,7 @@ public class StackEjemplos {
         runEjemplo4();
     }
 
-    private void runEjemplo4() {
+    private boolean runEjemplo4() {
         System.out.println("E4 -> Validador");
         
         String c = "(()[])";
