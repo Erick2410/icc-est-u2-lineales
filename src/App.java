@@ -1,5 +1,6 @@
 
 import stacks.demos.StacksDemos;
+import stacks.exercises.StacksEjercicios;
 import stacks.StacksEjemplos;
 
 public class App {
@@ -11,5 +12,7 @@ public class App {
 
         new StacksEjemplos();
         new StacksDemos();
+    
+        new StacksEjercicios();
     }
 }
