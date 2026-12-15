@@ -13,30 +13,31 @@ public class StackEjemplos {
         runEjemplo4();
     }
 
-    private boolean runEjemplo4() {
+   private void runEjemplo4() {
         System.out.println("E4 -> Validador");
-        
         String c = "(()[])";
         Stack<Character> s = new Stack<>();
         for (char ch : c.toCharArray()) {
-            
-            if (ch == '(' || ch == '['){
+            if (ch == '(' || ch == '[') {
                 s.push(ch);
             }
-            if (ch == ')' || ch == ']'){
-                if (s.isEmpty()){
-                    return false;
+            if (ch == ')' || ch == ']') {
+                if (s.isEmpty()) {
+                    System.out.println("Resultado -> false");
+                    return;
                 }
                 char u = s.pop();
-                if (ch == ')' && u != '('){
-                    return false;
+                if (ch == ')' && u != '(') {
+                    System.out.println("Resultado -> false");
+                    return;
                 }
-                if (ch == ']' && u != '['){
-                    return false;
+                if (ch == ']' && u != '[') {
+                    System.out.println("Resultado -> false");
+                    return;
                 }
             }
         }
-            return s.isEmpty();
+        System.out.println("Resultado -> " + s.isEmpty());
     }
 
     private void runEjemplo3() {
