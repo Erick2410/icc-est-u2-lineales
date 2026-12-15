@@ -1,5 +1,6 @@
-import stacks.StackEjemplos;
-import stacks.Demos.StacksDemos;
+
+import stacks.demos.StacksDemos;
+import stacks.StacksEjemplos;
 
 public class App {
     public static void main(String[] args) throws Exception {
@@ -8,7 +9,7 @@ public class App {
 
         //System.out.println(StackEjemplos);
 
-        new StackEjemplos();
+        new StacksEjemplos();
         new StacksDemos();
     }
 }

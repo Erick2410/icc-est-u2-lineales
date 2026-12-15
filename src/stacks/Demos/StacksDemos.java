@@ -1,4 +1,4 @@
-package stacks.Demos;
+package stacks.demos;
 
 public class StacksDemos {
     public StacksDemos() {

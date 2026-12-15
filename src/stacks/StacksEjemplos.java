@@ -4,9 +4,9 @@ import java.util.Stack;
 
 import models.Persona;
 
-public class StackEjemplos {
+public class StacksEjemplos {
     
-    public StackEjemplos(){
+    public StacksEjemplos(){
         runEjemplo1();
         runEjemplo2();
         runEjemplo3();
