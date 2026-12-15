@@ -12,6 +12,7 @@ public class StackEjercicio5 {
         System.out.println("Adicional 25 -> " + toBinary(25));
     }
 
+    
     public static String toBinary(int n) {
         if (n == 0) {
             return "0";

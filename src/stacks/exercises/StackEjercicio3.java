@@ -40,6 +40,7 @@ public class StackEjercicio3 {
         System.out.println("] queda: " + s4);
     }
 
+    
     public static void printArray(int[] arr) {
         for (int i = 0; i < arr.length; i++) {
             if (i > 0) {

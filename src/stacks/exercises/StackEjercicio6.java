@@ -24,6 +24,7 @@ public class StackEjercicio6 {
         System.out.println("Adicional [5,5] -> Original: " + dup + " | Copia: " + copy(dup));
     }
 
+    
     public static Deque<Integer> copy(Deque<Integer> original) {
         Deque<Integer> aux = new ArrayDeque<>();
         Deque<Integer> copia = new ArrayDeque<>();

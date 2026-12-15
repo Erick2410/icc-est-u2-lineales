@@ -11,6 +11,7 @@ public class StackEjercicio4 {
             size = 0;
         }
 
+        
         public void push(int v) {
             if (size == data.length) {
                 System.out.println("Pila llena, no se puede insertar " + v);
